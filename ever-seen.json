@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T01:58:07Z",
+ "updated_at": "2026-11-29T02:02:28Z",
  "urls": {
   "https://19.bbk.ac.uk/article/id/1717": {
    "first_seen_at": "2026-10-26T02:05:43Z"
@@ -9594,6 +9594,15 @@
   },
   "https://doi.org/10.1086/743848": {
    "first_seen_at": "2026-11-28T01:58:07Z"
+  },
+  "https://www.youtube.com/watch?v=BsMVspVnQiI": {
+   "first_seen_at": "2026-11-29T02:02:28Z"
+  },
+  "https://www.youtube.com/watch?v=gCwoPKnp12U": {
+   "first_seen_at": "2026-11-29T02:02:28Z"
+  },
+  "https://www.upi.com/Top_News/World-News/2026/11/25/lebanon-iran-expanionist-strategy-in-doubt/8511795630505": {
+   "first_seen_at": "2026-11-29T02:02:28Z"
   }
  }
 }
