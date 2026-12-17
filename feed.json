@@ -1,19 +1,61 @@
 {
-  "generated_at": "2026-12-16T01:56:17Z",
+  "generated_at": "2026-12-17T01:56:04Z",
   "items": [
     {
-      "title": "🌦️ +13°C",
+      "title": "🌧️ +13°C",
       "url": "https://wttr.in/Herzliya",
       "source": "wttr.in",
-      "published_at": "2026-12-16T01:56:17Z",
-      "added_at": "2026-12-16T01:56:17Z"
+      "published_at": "2026-12-17T01:56:04Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
-      "title": "📈 S&P 500 6,893.46 (-1.30%) · Nasdaq 23,106.43 (-0.87%) · SPCX $149.25 (+1.57%) · NVDA $119.22 (-3.56%) · WTI $76.42 (-1.42%) · USD/ILS ₪3.39",
+      "title": "📈 S&P 500 6,974.08 (+1.17%) · Nasdaq 23,448.50 (+1.48%) · SPCX $147.21 (-1.37%) · NVDA $123.28 (+3.41%) · WTI $79.15 (+1.03%) · USD/ILS ₪3.38",
       "url": "https://finance.yahoo.com/quote/%5EGSPC",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-16T01:56:17Z",
-      "added_at": "2026-12-16T01:56:17Z"
+      "published_at": "2026-12-17T01:56:04Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "EPISODE 230: HORROR MOVIES",
+      "url": "https://www.bronzeagepervert.yoga/p/episode-230-horror-movies",
+      "source": "Magenta Notebooks (Bronze Age Pervert)",
+      "published_at": "2026-12-16T22:30:01Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "A Fresh Start, Please",
+      "url": "https://newsletter.amitsegal.net/p/its-noon-in-israel-a-fresh-start",
+      "source": "It's Noon In Israel (Amit Segal)",
+      "published_at": "2026-12-16T12:02:21Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "The Psychology Behind the Maxxing Movement",
+      "url": "https://hannahspier.substack.com/p/the-psychology-behind-the-maxxing",
+      "source": "Psychobabble (Hannah Spier)",
+      "published_at": "2026-12-16T11:25:49Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "What Cocktail and Bartending Trends Should Disappear in 2027?",
+      "url": "https://punchdrink.com/articles/cocktail-bartending-trends-2026/",
+      "source": "PUNCH",
+      "published_at": "2026-12-16T11:00:33Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "What the Archive Reveals about The Lover",
+      "url": "https://lithub.com/what-the-archive-reveals-about-the-lover/",
+      "source": "Literary Hub",
+      "published_at": "2026-12-16T08:50:40Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
+      "title": "How Qatar Lobbied the US’ Antisemitism Envoy",
+      "url": "https://www.effort.news/qatar",
+      "source": "Effort",
+      "published_at": "2026-12-16T00:00:00Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "▶️ Carl Youngblood — How to Build Spiritual Sovereignty",
@@ -28,6 +70,13 @@
       "source": "Smithsonian Magazine",
       "published_at": "2026-12-15T19:33:43Z",
       "added_at": "2026-12-16T01:56:17Z"
+    },
+    {
+      "title": "Ultraprocessed Foods Aren’t Always Unhealthy",
+      "url": "https://nautil.us/ultraprocessed-foods-arent-always-unhealthy-1287636/",
+      "source": "Nautilus",
+      "published_at": "2026-12-15T19:00:00Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "▶️ The Hunt For Gollum - Now You Have My Attention!",
@@ -100,11 +149,25 @@
       "added_at": "2026-12-16T01:56:17Z"
     },
     {
+      "title": "The EU’s response to Chinese competition must not slow Europe’s EV revolution",
+      "url": "https://www.chathamhouse.org/2026/12/eus-response-chinese-competition-must-not-slow-europes-ev-revolution",
+      "source": "Chatham House",
+      "published_at": "2026-12-14T12:00:00Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
       "title": "Should auld acquaintance be forgot",
       "url": "https://languagelog.ldc.upenn.edu/nll/?p=74760",
       "source": "Language Log",
       "published_at": "2026-12-14T11:51:00Z",
       "added_at": "2026-12-16T01:56:17Z"
+    },
+    {
+      "title": "How AI can revolutionize historical research",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html",
+      "source": "Marginal Revolution",
+      "published_at": "2026-12-14T08:26:09Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "Open Bar #209 - Dune 3, Woke-aylte, AKOTSK Season 2",
@@ -149,13 +212,6 @@
       "added_at": "2026-12-14T01:57:52Z"
     },
     {
-      "title": "US Senate Votes To End FAA's Supersonic Flight Ban Imposed 53 Years Ago",
-      "url": "https://simpleflying.com/us-senate-votes-end-faa-supersonic-ban-imposed-53-years-ago/",
-      "source": "Simple Flying",
-      "published_at": "2026-12-11T21:35:00Z",
-      "added_at": "2026-12-13T02:00:27Z"
-    },
-    {
       "title": "▶️ Lincoln Cannon — Humanity Will Become a Creator",
       "url": "https://www.youtube.com/watch?v=37BmYlH4U7k",
       "source": "YouTube · The Students",
@@ -163,33 +219,25 @@
       "added_at": "2026-12-14T01:57:52Z"
     },
     {
-      "title": "What Changes with the Change Government?",
-      "url": "https://newsletter.amitsegal.net/p/its-noon-in-israel-what-changes-with",
-      "source": "Substack · It's Noon In Israel",
-      "published_at": "2026-12-11T12:02:04Z",
-      "added_at": "2026-12-12T01:56:17Z"
+      "title": "The secrets to living a long and healthy life",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
+      "source": "The Guardian",
+      "published_at": "2026-12-11T15:00:08Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
-      "title": "▶️ Germany’s Factories are Fleeing",
-      "url": "https://www.youtube.com/watch?v=a-JspK7uLBk",
-      "source": "YouTube · Peter St. Onge",
-      "published_at": "2026-12-11T12:00:00Z",
-      "added_at": "2026-12-14T01:57:52Z",
-      "summary": "Summary unavailable: the video has no transcript or topic description to draw on (the description is only sponsor links). Judging by the title, it covers German manufacturers moving production abroad."
+      "title": "How Spy Satellites Helped Prevent Nuclear War",
+      "url": "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
+      "source": "JSTOR Daily",
+      "published_at": "2026-12-11T14:27:25Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
-      "title": "Saudi Arabia Is Trying Shock Therapy With Iran",
-      "url": "https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/",
-      "source": "Foreign Policy",
-      "published_at": "2026-12-11T12:00:00Z",
-      "added_at": "2026-12-14T01:57:52Z"
-    },
-    {
-      "title": "A bordeaux bargain",
-      "url": "https://www.jancisrobinson.com/articles/bordeaux-bargain",
-      "source": "Jancis Robinson",
-      "published_at": "2026-12-11T12:00:00Z",
-      "added_at": "2026-12-14T01:57:52Z"
+      "title": "Four Waves From China: How Japan's Temples Were Built, Borrowed and Remade Over 1,000 Years",
+      "url": "https://www.liveauction.jp/news/japanese-temples-and-china-four-waves",
+      "source": "LiveAuction.jp",
+      "published_at": "2026-12-11T11:17:40Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "Mach vs Planck: the feud over whether reality exists without us",
@@ -199,18 +247,18 @@
       "added_at": "2026-12-16T01:56:17Z"
     },
     {
-      "title": "Is popular culture dying? Was the industrial revolution a bad idea?",
-      "url": "https://jmarriott.substack.com/p/is-popular-culture-dying-was-the",
-      "source": "Cultural Capital (James Marriott)",
-      "published_at": "2026-12-11T06:30:57Z",
-      "added_at": "2026-12-12T01:56:17Z"
+      "title": "La Monte Young’s eternal music",
+      "url": "https://engelsbergideas.com/notebook/la-monte-youngs-eternal-music/",
+      "source": "Engelsberg Ideas",
+      "published_at": "2026-12-11T08:57:54Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
-      "title": "Greenland prefers Denmark ties over US, but PM says he cannot rule out US influence efforts",
-      "url": "https://www.reuters.com/world/greenland-prefers-denmark-ties-over-us-pm-says-he-cannot-rule-out-us-influence-2026-12-10/",
-      "source": "Reuters",
-      "published_at": "2026-12-10T12:00:00Z",
-      "added_at": "2026-12-12T01:56:17Z"
+      "title": "Boris Petrushansky on Schumann: A Lifelong Journey",
+      "url": "https://interlude.hk/boris-petrushansky-a-lifelong-journey-into-the-world-of-schumann/",
+      "source": "Interlude",
+      "published_at": "2026-12-10T16:16:04Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "Latin America’s new right-wing leaders are finding the going tough",
@@ -220,6 +268,13 @@
       "added_at": "2026-12-15T02:01:19Z"
     },
     {
+      "title": "William Morris’ call to craft",
+      "url": "https://engelsbergideas.com/reviews/william-morris-call-to-craft/",
+      "source": "Engelsberg Ideas",
+      "published_at": "2026-12-09T15:40:31Z",
+      "added_at": "2026-12-17T01:56:04Z"
+    },
+    {
       "title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
       "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
       "source": "The Public Domain Review",
@@ -227,11 +282,11 @@
       "added_at": "2026-12-16T01:56:17Z"
     },
     {
-      "title": "The Year We Got Rid of the Phones",
-      "url": "https://www.theatlantic.com/technology/2026/12/2026-end-phone-based-childhood/689693/",
-      "source": "The Atlantic",
-      "published_at": "2026-12-09T12:00:00Z",
-      "added_at": "2026-12-14T01:57:52Z"
+      "title": "Sweden’s first raid of the Cold War",
+      "url": "https://engelsbergideas.com/essays/swedens-first-raid-of-the-cold-war/",
+      "source": "Engelsberg Ideas",
+      "published_at": "2026-12-09T11:01:03Z",
+      "added_at": "2026-12-17T01:56:04Z"
     },
     {
       "title": "Paradoxes Of Prescriptivism",
@@ -255,13 +310,6 @@
       "added_at": "2026-12-15T02:01:19Z"
     },
     {
-      "title": "Cursor Is Now Grok Build — Here's What Changes on December 7",
-      "url": "https://www.newtechie.com/2026/12/cursor-is-now-grok-build-heres-what.html",
-      "source": "New Techie",
-      "published_at": "2026-12-07T12:00:00Z",
-      "added_at": "2026-12-14T01:57:52Z"
-    },
-    {
       "title": "Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow",
       "url": "https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism",
       "source": "The Guardian",
@@ -276,13 +324,6 @@
       "added_at": "2026-12-16T01:56:17Z"
     },
     {
-      "title": "The NAME of it all",
-      "url": "https://languagelog.ldc.upenn.edu/nll/?p=74722",
-      "source": "Language Log",
-      "published_at": "2026-12-05T10:35:00Z",
-      "added_at": "2026-12-13T02:00:27Z"
-    },
-    {
       "title": "The Gulf’s Energy Future After the Hormuz Crisis",
       "url": "https://agsi.org/analysis/the-gulfs-energy-future-after-the-hormuz-crisis/",
       "source": "AGSI",
@@ -290,35 +331,14 @@
       "added_at": "2026-12-16T01:56:17Z"
     },
     {
-      "title": "Nick Land x Cyphers: The Full Transcript",
-      "url": "https://cyphersnews.substack.com/p/nick-land-x-cyphers-the-full-transcript",
-      "source": "Cyphers (Substack)",
-      "published_at": "2026-12-04T12:00:00Z",
-      "added_at": "2026-12-13T02:00:27Z"
-    },
-    {
       "title": "How Does Mechanistic Interpretability Work?",
       "url": "https://distill.md/how-mechanistic-interpretability-works",
       "source": "distill.md",
       "published_at": "2026-12-03T12:00:00Z",
       "added_at": "2026-12-15T02:01:19Z"
-    },
-    {
-      "title": "Where will the West get its heavy rare earths from?",
-      "url": "https://www.fastmarkets.com/insights/where-will-the-west-get-its-heavy-rare-earths-from/",
-      "source": "Fastmarkets",
-      "published_at": "2026-12-01T12:00:00Z",
-      "added_at": "2026-12-13T02:00:27Z"
-    },
-    {
-      "title": "▶️ It's time to start using your whole brain again | Iain McGilchrist: Full Interview",
-      "url": "https://www.youtube.com/watch?v=ZxHk6byETSM",
-      "source": "YouTube · The Well",
-      "published_at": "2026-11-17T12:00:00Z",
-      "added_at": "2026-12-13T02:00:27Z"
     }
   ],
   "_meta": {
-    "last_updated": "2026-12-16T01:56:17Z"
+    "last_updated": "2026-12-17T01:56:04Z"
   }
 }
