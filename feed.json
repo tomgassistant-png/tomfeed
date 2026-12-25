@@ -1,29 +1,33 @@
 {
-  "generated_at": "2026-12-24T02:03:50Z",
+  "generated_at": "2026-12-25T02:03:16Z",
   "items": [
     {
-      "title": "🌤️  +18°C",
+      "title": "🌤️  +21°C",
       "url": "https://wttr.in/Herzliya",
       "source": "wttr.in",
-      "published_at": "2026-12-24T02:03:50Z",
-      "added_at": "2026-12-24T02:03:50Z"
+      "published_at": "2026-12-25T02:03:16Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
-      "title": "📈 S&P 500 7,378.44 (+0.82%) · Nasdaq 25,028.96 (+1.14%) · SPCX $154.91 (+3.03%) · NVDA $140.81 (+4.36%) · WTI $81.29 (-3.62%) · USD/ILS ₪3.30",
+      "title": "📈 S&P 500 7,430.93 (+0.71%) · Nasdaq 25,187.15 (+0.63%) · SPCX $155.15 (+0.15%) · NVDA $141.83 (+0.72%) · WTI $80.93 (-0.44%) · USD/ILS ₪3.29",
       "url": "https://finance.yahoo.com/quote/%5EGSPC",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-24T02:03:50Z",
-      "added_at": "2026-12-24T02:03:50Z"
+      "published_at": "2026-12-25T02:03:16Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
-      "title": "Off Leash update 23 December 2026",
-      "url": "https://x.com/realErikDPrince/status/2135735089971519905",
-      "source": "X · Erik Prince (Off Leash)",
-      "published_at": "2026-12-23T13:51:40Z",
-      "body": "Off Leash update 23 December 2026\n\nIRAN\n•Pres. Trump hosted Israel’s new prime minister, Gadi Eisenkot, at Mar-a-Lago yesterday. The pair’s conversation focused on Iran, and they agreed to reboot a U.S.-Israeli strategic working group to coordinate policy and align on joint goals.\n•One of those goals is to block Iran’s efforts to develop chemical weapons. According to Eisenkot, Israeli intelligence found that Iran has recently pivoted from its long-standing religious aversion to chemical weapons and accelerated its efforts to build some.\n•Keen to avoid rattling stock markets before the end of the year, Trump pointedly noted that there’s “no immediate plan” for a new round of joint strikes on Iran.\n\nBANGLADESH\n•Bangladesh’s ousted former leader, Sheikh Hasina, reportedly tried to sneak back into her country from self-imposed exile in India. There are rumors that she’ll try again – this time by plane – sometime between December 25 and 27.\n•The government that replaced her in Dhaka has sentenced Hasina to death in absentia for her brutal crackdown on the protest movement that toppled her.\n•It wants her back in Bangladesh to face her sentence, but it doesn’t want her to return this way, which risks galvanizing her supporters into a resistance movement. \n\nUKRAINE\n•Pres. Zelensky proudly announced that Ukraine had carried out “the first 100% effective strike with our own ballistic missile” on an unspecified Russian target.\n•Ukraine built the FP-7 in a hurry – its development took about a year – by adding new technologies to hardware based on Soviet-era air defense systems.\n•It has an estimated range of 125-185 miles (200-300 km), so it won’t reach Moscow and is technically classified as a “ballistic drone” rather than a missile. But it could force Russia to shift military assets farther away from the border.\n•Ukraine and Russia begin the first of three, two-day holiday ceasefires tonight, and Zelensky said they plan to swap another 700 prisoners “in the near future.”\n•Separately, the IMF issued a fresh warning that Ukraine’s debt – currently 114% of GDP and projected to rise to 132% by 2028 – is “unsustainable” and will need restructuring. Russia’s strikes on energy and infrastructure targets have exacerbated Kyiv’s economic woes by hindering its productivity and raising its costs.\n\nCUBA\n•U.S. officials say there are plans in the works for possible near-term military or covert action against Cuba.\n•To kick that off, hundreds of U.S. troops will arrive at Guantánamo Bay in the coming days for a dress rehearsal of a raid intended to rile Cuban officials.\n•Pres. Trump downplayed concerns about imminent hostilities by noting that there’s no “immediate situation” requiring military intervention in Cuba. However, he hinted that that could change quickly if Cuba is being found to be building weapons or drones. U.S. intelligence suggests it already is.",
-      "added_at": "2026-12-24T02:03:50Z",
-      "off_leash_shown": true,
-      "off_leash_edition": "2026-12-24T02:03:50Z"
+      "title": "Hamas in Its Own Words",
+      "url": "https://newsletter.amitsegal.net/p/its-noon-in-israel-hamas-in-its-own",
+      "source": "It's Noon In Israel (Amit Segal)",
+      "published_at": "2026-12-24T12:02:20Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
+      "title": "What Women Have Forgotten About Being Married to Men",
+      "url": "https://hannahspier.substack.com/p/what-women-have-forgotten-about-being",
+      "source": "Psychobabble (Hannah Spier)",
+      "published_at": "2026-12-24T11:35:02Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
       "title": "▶️ Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
@@ -31,6 +35,20 @@
       "source": "YouTube · All-In Podcast",
       "published_at": "2026-12-24T01:24:30Z",
       "added_at": "2026-12-24T02:03:50Z"
+    },
+    {
+      "title": "Constantinople as Backstory",
+      "url": "https://languagehat.com/constantinople-as-backstory/",
+      "source": "Language Hat",
+      "published_at": "2026-12-24T00:00:00Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
+      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "source": "Astral Codex Ten",
+      "published_at": "2026-12-23T21:17:16Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
       "title": "AI, “singularity” and Military Past and Future",
@@ -138,13 +156,6 @@
       "added_at": "2026-12-22T01:59:26Z"
     },
     {
-      "title": "▶️ Dune: Part Three - The Spice Does Not Flow",
-      "url": "https://www.youtube.com/watch?v=57PUGvHYGY4",
-      "source": "YouTube · The Critical Drinker",
-      "published_at": "2026-12-21T17:00:08Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
       "title": "Why Gray’s Elegy is England’s ultimate poem",
       "url": "https://engelsbergideas.com/notebook/why-grays-elegy-is-englands-ultimate-poem/",
       "source": "Engelsberg Ideas",
@@ -157,27 +168,6 @@
       "source": "Works in Progress",
       "published_at": "2026-12-21T12:29:50Z",
       "added_at": "2026-12-24T02:03:50Z"
-    },
-    {
-      "title": "Eisenkot Refuses to Strike Iran",
-      "url": "https://newsletter.amitsegal.net/p/its-noon-in-israel-eisenkots-new",
-      "source": "It's Noon In Israel (Amit Segal)",
-      "published_at": "2026-12-21T12:02:35Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
-      "title": "▶️ The Bittersweet Lesson of AI with Ethan Mollick (EconTalk)",
-      "url": "https://www.youtube.com/watch?v=ZFyQkwF73ak",
-      "source": "YouTube · EconTalk (Hoover)",
-      "published_at": "2026-12-21T11:30:09Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
-      "title": "The fall and rise of the American boarding house",
-      "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
-      "source": "Works in Progress",
-      "published_at": "2026-12-21T11:13:50Z",
-      "added_at": "2026-12-22T01:59:26Z"
     },
     {
       "title": "The hominin in the mirror",
@@ -201,25 +191,11 @@
       "added_at": "2026-12-23T02:03:04Z"
     },
     {
-      "title": "#114. How to Divorce a Narcissistic or Borderline Woman | Divorce Lawyer Marilyn York",
-      "url": "https://hannahspier.substack.com/p/114-how-to-divorce-a-narcissistic",
-      "source": "Psychobabble (Hannah Spier)",
-      "published_at": "2026-12-21T09:53:19Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
       "title": "Two centuries of Léoville Barton: The château that never forgets who buys its wines",
       "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
       "source": "Decanter",
       "published_at": "2026-12-21T06:05:00Z",
       "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "Boeing’s swept-wing bomber wowed Seattle, and then the Army hid it",
-      "url": "https://www.geekwire.com/2026/boeings-swept-wing-bomber-wowed-seattle-and-then-the-army-hid-it/",
-      "source": "GeekWire",
-      "published_at": "2026-12-20T17:11:47Z",
-      "added_at": "2026-12-22T01:59:26Z"
     },
     {
       "title": "▶️ Open Bar #210 - Dunesday, Kurtzman Ejected, Narnia Nightmare",
@@ -236,18 +212,18 @@
       "added_at": "2026-12-24T02:03:50Z"
     },
     {
-      "title": "Why Handwriting Still Matters in a Digital Tibetan World",
-      "url": "https://www.tibetanreview.net/why-handwriting-still-matters-in-a-digital-tibetan-world/",
-      "source": "Tibetan Review",
-      "published_at": "2026-12-18T18:14:18Z",
-      "added_at": "2026-12-22T01:59:26Z"
+      "title": "The composer who can’t hear his own music: ‘It’s excruciating’",
+      "url": "https://www.theguardian.com/music/2026/dec/19/george-palmer-deaf-composer-who-cant-hear-his-own-music",
+      "source": "The Guardian",
+      "published_at": "2026-12-19T00:00:00Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T12:00:00Z",
-      "added_at": "2026-12-22T01:59:26Z"
+      "title": "Inside the cabin of Boom’s Overture supersonic jet",
+      "url": "https://aerospaceglobalnews.com/news/inside-the-cabin-of-americas-next-supersonic-passenger-jet/",
+      "source": "Aerospace Global News",
+      "published_at": "2026-12-18T09:47:00Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
       "title": "What is an LLM? Watch one work on your computer, step by step",
@@ -257,25 +233,11 @@
       "added_at": "2026-12-23T02:02:50Z"
     },
     {
-      "title": "The Language of the Esiris",
-      "url": "https://languagehat.com/the-language-of-the-esiris/",
-      "source": "Language Hat",
-      "published_at": "2026-12-17T21:19:22Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
       "title": "Opening the Strait of Hormuz is not enough",
       "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/",
       "source": "Brookings",
       "published_at": "2026-12-17T20:32:41Z",
       "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "Midwesterners Are Obsessed With a Peculiar Drink This Time of Year. The Rest of Us Would Benefit From a Sip.",
-      "url": "https://slate.com/life/2026/12/tom-jerry-cocktail-recipe-batter-history-origin.html",
-      "source": "Slate",
-      "published_at": "2026-12-17T16:07:44Z",
-      "added_at": "2026-12-22T01:59:26Z"
     },
     {
       "title": "The Greenland Paradox: The Price of Protection",
@@ -285,11 +247,18 @@
       "added_at": "2026-12-23T02:02:50Z"
     },
     {
-      "title": "How 100 years of flying has changed the world",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/how-100-years-of-flying-has-changed-the-world",
-      "source": "The Economist",
-      "published_at": "2026-12-17T00:00:00Z",
-      "added_at": "2026-12-22T01:59:26Z"
+      "title": "Everybody might be wrong about obesity. Science journalist Gary Taubes on why we get fat",
+      "url": "https://www.acsh.org/news/2026/12/17/everybody-might-be-wrong-about-obesity-science-journalist-gary-taubes-why-we-get",
+      "source": "ACSH",
+      "published_at": "2026-12-17T05:00:00Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
+      "title": "Good AI predictions",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=74768",
+      "source": "Language Log",
+      "published_at": "2026-12-16T13:08:56Z",
+      "added_at": "2026-12-25T02:03:16Z"
     },
     {
       "title": "Krasner and Pollock’s unequal partnership",
@@ -313,6 +282,13 @@
       "added_at": "2026-12-23T02:02:50Z"
     },
     {
+      "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+      "url": "https://publicdomainreview.org/collection/alpine-architecture",
+      "source": "The Public Domain Review",
+      "published_at": "2026-12-09T00:00:00Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
       "title": "Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917)",
       "url": "https://publicdomainreview.org/collection/talking-gloves",
       "source": "The Public Domain Review",
@@ -334,14 +310,35 @@
       "added_at": "2026-12-23T02:02:50Z"
     },
     {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "source": "NOEMA",
+      "published_at": "2026-12-03T14:19:30Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
       "title": "A Decade On, a Divided Colombia Reflects on Peace with the FARC",
       "url": "https://www.crisisgroup.org/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc",
       "source": "International Crisis Group",
       "published_at": "2026-12-03T00:00:00Z",
       "added_at": "2026-12-24T02:03:50Z"
+    },
+    {
+      "title": "The Road To Modernity Leads West From China",
+      "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+      "source": "NOEMA",
+      "published_at": "2026-11-30T16:11:21Z",
+      "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
+      "title": "The coming age of sodium-ion batteries",
+      "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
+      "source": "Noahpinion",
+      "published_at": "2026-11-27T19:42:40Z",
+      "added_at": "2026-12-25T02:03:16Z"
     }
   ],
   "_meta": {
-    "last_updated": "2026-12-24T02:03:50Z"
+    "last_updated": "2026-12-25T02:03:16Z"
   }
 }
