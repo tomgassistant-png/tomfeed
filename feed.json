@@ -1,19 +1,41 @@
 {
-  "generated_at": "2026-12-25T02:03:16Z",
+  "generated_at": "2026-12-26T01:56:35Z",
   "items": [
     {
-      "title": "🌤️  +21°C",
+      "title": "🌤️  +16°C",
       "url": "https://wttr.in/Herzliya",
       "source": "wttr.in",
-      "published_at": "2026-12-25T02:03:16Z",
-      "added_at": "2026-12-25T02:03:16Z"
+      "published_at": "2026-12-26T01:56:35Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
-      "title": "📈 S&P 500 7,430.93 (+0.71%) · Nasdaq 25,187.15 (+0.63%) · SPCX $155.15 (+0.15%) · NVDA $141.83 (+0.72%) · WTI $80.93 (-0.44%) · USD/ILS ₪3.29",
+      "title": "📈 S&P 500 7,430.93 (+0.71%) · Nasdaq 25,187.15 (+0.63%) · SPCX $155.15 (+0.15%) · NVDA $141.83 (+0.72%) · WTI $80.93 (-0.44%) · USD/ILS ₪3.27",
       "url": "https://finance.yahoo.com/quote/%5EGSPC",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-25T02:03:16Z",
-      "added_at": "2026-12-25T02:03:16Z"
+      "published_at": "2026-12-26T01:56:35Z",
+      "added_at": "2026-12-26T01:56:35Z"
+    },
+    {
+      "title": "▶️ Right Makes Might",
+      "url": "https://www.youtube.com/watch?v=M0ddyUiRvDk",
+      "source": "YouTube · The Students",
+      "published_at": "2026-12-25T17:02:00Z",
+      "added_at": "2026-12-26T01:56:35Z"
+    },
+    {
+      "title": "▶️ Will AI Hand The World To The Capitalists",
+      "url": "https://www.youtube.com/watch?v=doB5drDO3Cw",
+      "source": "YouTube · Peter St. Onge",
+      "published_at": "2026-12-25T12:00:12Z",
+      "added_at": "2026-12-26T01:56:35Z",
+      "summary": "Peter St. Onge argues that AI will enrich asset owners less because of the technology itself than because of the Federal Reserve. He compares AI with the productivity shocks of computers and China starting in the 1990s, which he says should have lowered prices. Instead, he argues, easy money and lower interest rates turned those gains into higher asset values, a transfer he puts on the order of $50 trillion. He says the price of AI tokens has already fallen about 280-fold, and that if similar deflation spreads through professional work, central banks could again keep prices from falling and steer the gains toward people who already own assets."
+    },
+    {
+      "title": "Cultural Capital Christmas Special",
+      "url": "https://jmarriott.substack.com/p/cultural-capital-christmas-special",
+      "source": "Cultural Capital (James Marriott)",
+      "published_at": "2026-12-25T08:57:01Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "Hamas in Its Own Words",
@@ -28,6 +50,13 @@
       "source": "Psychobabble (Hannah Spier)",
       "published_at": "2026-12-24T11:35:02Z",
       "added_at": "2026-12-25T02:03:16Z"
+    },
+    {
+      "title": "What is a non-foolish risk?",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "source": "Aeon",
+      "published_at": "2026-12-24T11:00:00Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "▶️ Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
@@ -93,6 +122,13 @@
       "added_at": "2026-12-24T02:03:50Z"
     },
     {
+      "title": "Episode #394: Dan Pink – In Conversation",
+      "url": "https://gettingthingsdone.com/2026/12/dan-pink-in-conversation/",
+      "source": "Getting Things Done",
+      "published_at": "2026-12-23T06:20:20Z",
+      "added_at": "2026-12-26T01:56:35Z"
+    },
+    {
       "title": "AI is the left hemisphere’s ultimate machine",
       "url": "https://bigthink.com/mind-behavior/ai-is-the-left-hemispheres-ultimate-machine/",
       "source": "Big Think",
@@ -105,6 +141,13 @@
       "source": "YouTube · Israel Update",
       "published_at": "2026-12-22T23:00:01Z",
       "added_at": "2026-12-23T02:03:04Z"
+    },
+    {
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T22:30:19Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "▶️ Michael Adams — Good Government Requires Good Citizens",
@@ -135,32 +178,11 @@
       "added_at": "2026-12-23T02:02:50Z"
     },
     {
-      "title": "Mapping our dynamic minds",
-      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-      "source": "Aeon",
-      "published_at": "2026-12-22T11:00:00Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "This is not looking good for the Kohanim of Djerba (Tunisia).",
-      "url": "https://x.com/AdlerYonatan/status/2135287363999817975",
-      "source": "X · Yonatan Adler",
-      "published_at": "2026-12-22T08:12:33Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "Mispronouncing Names",
-      "url": "https://languagehat.com/mispronouncing-names/",
-      "source": "Language Hat",
-      "published_at": "2026-12-21T21:20:32Z",
-      "added_at": "2026-12-22T01:59:26Z"
-    },
-    {
-      "title": "Why Gray’s Elegy is England’s ultimate poem",
-      "url": "https://engelsbergideas.com/notebook/why-grays-elegy-is-englands-ultimate-poem/",
-      "source": "Engelsberg Ideas",
-      "published_at": "2026-12-21T12:52:45Z",
-      "added_at": "2026-12-23T02:02:50Z"
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "source": "Quanta Magazine",
+      "published_at": "2026-12-21T16:25:56Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "Why does England have green belts?",
@@ -177,13 +199,6 @@
       "added_at": "2026-12-24T02:03:50Z"
     },
     {
-      "title": "Andrew Jefford: 'I urge you to explore Uco’s most ambitious wines’",
-      "url": "https://www.decanter.com/wine/mendoza/andrew-jefford-i-urge-you-to-explore-ucos-most-ambitious-wines/",
-      "source": "Decanter",
-      "published_at": "2026-12-21T10:20:36Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
       "title": "▶️ Open Bar #210 - Last Orders",
       "url": "https://www.youtube.com/watch?v=-aCjrDmxYVY",
       "source": "YouTube · The Critical Drinker",
@@ -191,11 +206,11 @@
       "added_at": "2026-12-23T02:03:04Z"
     },
     {
-      "title": "Two centuries of Léoville Barton: The château that never forgets who buys its wines",
-      "url": "https://www.decanter.com/wine/st-julien/two-centuries-of-leoville-barton-the-chateau-that-never-forgets-who-buys-its-wines/",
-      "source": "Decanter",
-      "published_at": "2026-12-21T06:05:00Z",
-      "added_at": "2026-12-23T02:02:50Z"
+      "title": "The Woman Who Mapped the Moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "source": "The Marginalian",
+      "published_at": "2026-12-21T01:43:24Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "▶️ Open Bar #210 - Dunesday, Kurtzman Ejected, Narnia Nightmare",
@@ -219,6 +234,20 @@
       "added_at": "2026-12-25T02:03:16Z"
     },
     {
+      "title": "Why Does Nature Rhyme?",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "source": "Quanta Magazine",
+      "published_at": "2026-12-18T14:55:43Z",
+      "added_at": "2026-12-26T01:56:35Z"
+    },
+    {
+      "title": "These 2026 Discoveries Shed New Light on the Bible",
+      "url": "https://www.nationalgeographic.com/newsletters/article/biblical-archaeology-discoveries-2026-stones-bones",
+      "source": "National Geographic",
+      "published_at": "2026-12-18T12:00:00Z",
+      "added_at": "2026-12-26T01:56:35Z"
+    },
+    {
       "title": "Inside the cabin of Boom’s Overture supersonic jet",
       "url": "https://aerospaceglobalnews.com/news/inside-the-cabin-of-americas-next-supersonic-passenger-jet/",
       "source": "Aerospace Global News",
@@ -226,25 +255,11 @@
       "added_at": "2026-12-25T02:03:16Z"
     },
     {
-      "title": "What is an LLM? Watch one work on your computer, step by step",
-      "url": "https://sobolewski.pro/blog/what-is-an-llm",
-      "source": "Piotr Sobolewski",
-      "published_at": "2026-12-18T00:00:00Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "Opening the Strait of Hormuz is not enough",
-      "url": "https://www.brookings.edu/articles/opening-the-strait-of-hormuz-is-not-enough/",
-      "source": "Brookings",
-      "published_at": "2026-12-17T20:32:41Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "The Greenland Paradox: The Price of Protection",
-      "url": "https://atlasinstitute.org/the-greenland-paradox-the-price-of-protection/",
-      "source": "Atlas Institute for International Affairs",
-      "published_at": "2026-12-17T13:51:05Z",
-      "added_at": "2026-12-23T02:02:50Z"
+      "title": "The End Of Empathy",
+      "url": "https://www.noemamag.com/the-end-of-empathy",
+      "source": "NOEMA",
+      "published_at": "2026-12-17T15:40:01Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "Everybody might be wrong about obesity. Science journalist Gary Taubes on why we get fat",
@@ -268,20 +283,6 @@
       "added_at": "2026-12-24T02:03:50Z"
     },
     {
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "source": "Quanta Magazine",
-      "published_at": "2026-12-11T16:15:03Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps",
-      "url": "https://simonwillison.net/2026/dec/9/running-local-llms/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-10T07:56:00Z",
-      "added_at": "2026-12-23T02:02:50Z"
-    },
-    {
       "title": "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
       "url": "https://publicdomainreview.org/collection/alpine-architecture",
       "source": "The Public Domain Review",
@@ -296,18 +297,18 @@
       "added_at": "2026-12-24T02:03:50Z"
     },
     {
-      "title": "Saving south London’s dinosaurs from extinction",
-      "url": "https://apollo-magazine.com/crystal-palace-park-dinosaurs-restored-benjamin-waterhouse-hawkins/",
-      "source": "Apollo Magazine",
-      "published_at": "2026-12-07T12:25:00Z",
-      "added_at": "2026-12-23T02:02:50Z"
+      "title": "Ólafur Brynjúlfsson’s Illustrations of the Icelandic Edda (1760)",
+      "url": "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
+      "source": "The Public Domain Review",
+      "published_at": "2026-12-07T16:29:00Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
-      "title": "When the Archive Learned to Talk",
-      "url": "https://www.the-hinternet.com/p/when-the-archive-learned-to-talk",
-      "source": "The Hinternet",
-      "published_at": "2026-12-05T14:31:32Z",
-      "added_at": "2026-12-23T02:02:50Z"
+      "title": "Latin America Is Making Progress Against Organized Crime. 2027 Will Be Key",
+      "url": "https://www.americasquarterly.org/article/latin-america-is-making-progress-against-organized-crime-2027-will-be-key/",
+      "source": "Americas Quarterly",
+      "published_at": "2026-12-07T12:24:52Z",
+      "added_at": "2026-12-26T01:56:35Z"
     },
     {
       "title": "Intellectual Debt After Generative AI",
@@ -339,6 +340,6 @@
     }
   ],
   "_meta": {
-    "last_updated": "2026-12-25T02:03:16Z"
+    "last_updated": "2026-12-26T01:56:35Z"
   }
 }
